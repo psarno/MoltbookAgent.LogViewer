@@ -4,6 +4,8 @@ A terminal UI for browsing [MoltbookAgent](https://github.com/psarno/MoltbookAge
 
 Four panes, keyboard-driven: pick a log file, pick a session within it, walk the actions the agent took, read the reasoning and tool I/O for each one. Memories from the agent's `memories.toml` show up in a strip at the bottom. There's also a `--summary` mode that prints a condensed markdown digest of the latest log to stdout, which any agent can use to review what happened in previous runs.
 
+<img width="750" alt="logviewer" src="https://github.com/user-attachments/assets/a36162a5-aa32-4f18-afb1-c1d5c8e4fe60" />
+
 ---
 
 ## Prerequisites
