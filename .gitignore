@@ -1,0 +1,13 @@
+# Build artifacts
+bin/
+obj/
+
+# IDE
+.vscode/
+*.user
+*.suo
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db
